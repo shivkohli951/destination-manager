@@ -1,0 +1,12 @@
+/* index.css */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f2f5;
+}
+/* No correction needed. The code is already correct and follows best practices. */
+* {
+    box-sizing: border-box;
+}
